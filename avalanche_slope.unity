@@ -344781,6 +344781,7 @@ MonoBehaviour:
   Lights: 1
   MinimapTextureOverride: {fileID: 0}
   MinimapResolution: 512
+  CustomMusicTracks: []
   PostExposure: 0
   PostColorFilter: {r: 1, g: 1, b: 1, a: 1}
   FogOverride: 0
@@ -418922,7 +418923,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e17a2ccf71e902840ae1beca4d34117e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  MapVersion: 3
+  MapVersion: 4
   MapName: Avalanche Slope
   MapAuthor: Dnawrkshp
   MapDescription: If you like watching heroes get pulverized by falling debris, you're
