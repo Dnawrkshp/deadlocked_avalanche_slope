@@ -122361,6 +122361,7 @@ MonoBehaviour:
   Stats:
   - Name: Distance
     DisplayOnEndGameScoreboard: 1
+    TrackInDzo: 0
     Source: 10
     ValueType: 2
     RoundAggregateType: 0
@@ -122369,6 +122370,7 @@ MonoBehaviour:
     TrackerSave: 0
   - Name: Deaths
     DisplayOnEndGameScoreboard: 1
+    TrackInDzo: 1
     Source: 1
     ValueType: 0
     RoundAggregateType: 0
@@ -122377,6 +122379,7 @@ MonoBehaviour:
     TrackerSave: 0
   - Name: Time
     DisplayOnEndGameScoreboard: 1
+    TrackInDzo: 0
     Source: 11
     ValueType: 1
     RoundAggregateType: 0
@@ -122385,6 +122388,7 @@ MonoBehaviour:
     TrackerSave: 0
   - Name: Best Distance
     DisplayOnEndGameScoreboard: 0
+    TrackInDzo: 1
     Source: 10
     ValueType: 2
     RoundAggregateType: 0
@@ -122393,11 +122397,21 @@ MonoBehaviour:
     TrackerSave: 0
   - Name: Fastest Time
     DisplayOnEndGameScoreboard: 0
+    TrackInDzo: 1
     Source: 11
     ValueType: 1
     RoundAggregateType: 0
     TrackerSlot: 2
     TrackerType: 2
+    TrackerSave: 0
+  - Name: Total Distance
+    DisplayOnEndGameScoreboard: 0
+    TrackInDzo: 1
+    Source: 10
+    ValueType: 2
+    RoundAggregateType: 0
+    TrackerSlot: 3
+    TrackerType: 0
     TrackerSave: 0
 --- !u!1 &576247240
 GameObject:
@@ -271247,21 +271261,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a7581ed5df5210f499e7b3548ce5b8ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  CheckpointEnabled: 1
-  GateEnabled: 1
-  MessagerEnabled: 1
-  MoverEnabled: 1
-  PlatformEnabled: 1
-  ControllerEnabled: 1
-  LaserbeamEnabled: 1
-  LaserEnabled: 1
-  PvarPokeEnabled: 1
-  HackerorbEnabled: 1
-  RadarBlipEnabled: 1
-  HealthProxyEnabled: 1
-  LaunchStreamEnabled: 1
-  HoldableProxyEnabled: 1
-  SoulCollectorEnabled: 1
 --- !u!114 &1285599823
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -344775,6 +344774,7 @@ MonoBehaviour:
   Shrubs: 1
   Sky: 1
   IncludeInExport: []
+  EmbeddedMobyModelOverrides: []
   TieBrightness: 1
   ShrubBrightness: 1
   TfragBrightness: 1
@@ -418923,7 +418923,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e17a2ccf71e902840ae1beca4d34117e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  MapVersion: 4
+  MapVersion: 5
   MapName: Avalanche Slope
   MapAuthor: Dnawrkshp
   MapDescription: If you like watching heroes get pulverized by falling debris, you're
